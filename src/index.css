@@ -1,0 +1,107 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 20% 97%;
+    --foreground: 220 30% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 30% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 30% 15%;
+
+    --primary: 210 80% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 170 60% 45%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 220 15% 92%;
+    --muted-foreground: 220 10% 45%;
+
+    --accent: 38 90% 55%;
+    --accent-foreground: 220 30% 15%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 15% 88%;
+    --input: 220 15% 88%;
+    --ring: 210 80% 50%;
+
+    --radius: 1rem;
+
+    --solver-gradient: linear-gradient(135deg, hsl(210 80% 50%), hsl(170 60% 45%));
+    --solver-gradient-warm: linear-gradient(135deg, hsl(38 90% 55%), hsl(20 85% 55%));
+    --solver-shadow: 0 4px 24px -4px hsl(210 80% 50% / 0.2);
+    --solver-shadow-lg: 0 12px 40px -8px hsl(210 80% 50% / 0.25);
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+  }
+
+  .dark {
+    --background: 222 30% 10%;
+    --foreground: 210 20% 90%;
+
+    --card: 222 25% 14%;
+    --card-foreground: 210 20% 90%;
+
+    --popover: 222 25% 14%;
+    --popover-foreground: 210 20% 90%;
+
+    --primary: 210 80% 55%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 170 55% 40%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 222 20% 20%;
+    --muted-foreground: 220 10% 60%;
+
+    --accent: 38 80% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 70% 45%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 222 20% 22%;
+    --input: 222 20% 22%;
+    --ring: 210 80% 55%;
+  }
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Comfortaa', cursive;
+  }
+}
+
+@layer utilities {
+  .gradient-primary {
+    background: var(--solver-gradient);
+  }
+  .gradient-warm {
+    background: var(--solver-gradient-warm);
+  }
+  .shadow-solver {
+    box-shadow: var(--solver-shadow);
+  }
+  .shadow-solver-lg {
+    box-shadow: var(--solver-shadow-lg);
+  }
+}
